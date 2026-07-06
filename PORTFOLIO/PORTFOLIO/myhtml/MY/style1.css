@@ -1,0 +1,61 @@
+button{
+    background-color:pink;
+}
+h1{
+    color:red;
+}
+p{
+    color:rgb(17, 24, 127);
+    text-decoration:underline;
+    
+}
+#box1{
+    HEIGHT: 100px;
+    background-color:rgb(255, 77, 0);
+    width:50px;
+    border: 2px solid black;
+    display:inline-block;
+    margin-right: 50px;
+    padding-right: 50px;
+    text-align: center;
+    text-decoration: underline;
+    color: rgba(30, 3, 18,1);
+}
+    #box2{
+    HEIGHT: 100px;
+    background-color:rgb(255, 77, 0);
+    width:50px;
+    border: 2px solid black;
+    display:inline-block;
+    margin-right: 50px;
+    padding-right: 50px;
+    text-align: center;
+    text-decoration: underline;
+    color: rgba(30, 3, 18,1);
+ }
+ #box3{
+     HEIGHT: 100px;
+     background-color:rgb(255, 77, 0);
+     width:50px;
+     border: 2px solid black;
+     display:inline-block;
+     margin-right: 50px;
+     padding-right: 50px;
+      text-align: center;
+      text-decoration: underline;
+      color: rgba(30, 3, 18,1);
+  }
+
+  #box4{ 
+    HEIGHT: 100px;
+    background-color:rgb(255, 77, 0);
+    width:50px;
+    border: 2px solid black;
+    display:inline-block;
+    margin-right: 50px;
+    padding-right: 50px;
+    text-align: center;
+    text-decoration: underline;
+    color: rgba(30, 3, 18,1);
+  } 
+  
